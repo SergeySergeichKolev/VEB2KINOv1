@@ -1,0 +1,118 @@
+/* MovieInfo.css */
+.movie-info {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  gap: 25px;
+  background: #1f1b16;
+  background-image: radial-gradient(circle at 70% 20%, #3e3529 0%, #1f1b16 80%);
+  border: 1px solid #7a623b;
+  border-radius: 16px;
+  padding: 30px 30px;
+  box-shadow:
+    0 20px 30px -10px #000,
+    inset 0 0 30px rgba(180, 130, 50, 0.1);
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.movie-info::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  border: 1px solid #b5986b;
+  border-radius: 10px;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+.movie-info__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.movie-info__rate,
+.movie-info__author,
+.movie-info__genre {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #b8aa8c;
+  font-family: "Cormorant Garamond", serif;
+  letter-spacing: 0.5px;
+}
+
+.movie-info__rate {
+  font-weight: 700;
+  color: #e9c380;
+  font-size: 1.8rem;
+  text-shadow: 0 0 8px #cb9e5e;
+}
+
+.movie-info__author,
+.movie-info__genre {
+  font-style: italic;
+}
+
+.movie-info__content {
+  text-align: center;
+}
+
+.movie-info__title {
+  margin: 0 0 15px;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #efdfbe;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow:
+    3px 3px 0 #3e2e1c,
+    5px 5px 10px #000;
+}
+
+.movie-info__text {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: #cabca3;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  font-style: italic;
+  border-left: 2px solid #947c58;
+  border-right: 2px solid #947c58;
+  padding: 0 20px;
+}
+
+.movie-info__buttons {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.movie-info__buy-btn {
+  background: transparent;
+  color: #dbbc87;
+  border: 2px solid #b69262;
+  border-radius: 40px;
+  padding: 14px 35px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  font-family: "Cormorant Garamond", serif;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  box-shadow: 0 0 15px rgba(180, 140, 70, 0.2);
+  background: linear-gradient(145deg, #2f271e, #1f1a14);
+}
+
+.movie-info__buy-btn:hover {
+  background: #b69262;
+  color: #0f0f0f;
+  border-color: #ebc28b;
+  box-shadow: 0 0 25px #c9a04b;
+  transform: scale(1.02);
+}

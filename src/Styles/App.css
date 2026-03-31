@@ -1,0 +1,50 @@
+/* App.css */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&display=swap");
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  background-color: #0f0f0f;
+  min-height: 100vh;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  color: #d9d0b5;
+  position: relative;
+}
+
+.main::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(
+      circle at 30% 30%,
+      rgba(100, 70, 30, 0.1) 0%,
+      transparent 50%
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgba(80, 60, 30, 0.05) 0px,
+      rgba(80, 60, 30, 0.05) 2px,
+      transparent 2px,
+      transparent 8px
+    );
+  pointer-events: none;
+}
+
+.films-list {
+  list-style: none;
+  padding: 0;
+  margin: 40px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px 20px;
+}
+
+.films-element {
+  display: flex;
+  justify-content: center;
+}

@@ -1,0 +1,36 @@
+import { IMovie } from "@/Data/interfaces";
+import "../Styles/MovieInfo.css";
+import { useState } from "react";
+import Popup from "./Popup";
+
+interface MovieInfoProps {
+  film: IMovie;
+}
+
+export default function MovieInfo({ film }: MovieInfoProps) {
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <div
+      style={{ backgroundImage: `url(${film.image})` }}
+      className="movie-info"
+    >
+      <div className="movie-info__stats">
+        <p className="movie-info__rate">{film.rating}</p>
+        <p className="movie-info__author">{film.producer}</p>
+        <p className="movie-info__genre">{film.genre}</p>
+      </div>
+      <div className="movie-info__content">
+        <h1 className="movie-info__title">{film.title}</h1>
+        <p className="movie-info__text">{film.description}</p>
+      </div>
+      <div className="movie-info__buttons">
+        <button onClick={() => setIsOpen(true)} className="movie-info__buy-btn">
+          Купить билет
+        </button>
+      </div>
+
+      {isOpen && <Popup film={film} onClose={() => setIsOpen(false)}></Popup>}
+    </div>
+  );
+}
